@@ -30,3 +30,13 @@ This project builds a **Predictive Maintenance (PdM)** pipeline to detect early 
 ├── models/             # Anomaly detection, Survival Analysis, and LightGBM RUL
 ├── evaluation/         # Asymmetric cost-matrix and C-index benchmarks
 └── notebooks/          # Degradation curve visualization and SHAP explainability
+Roadmap
+[ ] Build multivariate telemetry preprocessing and cycle-level feature pipeline
+
+[ ] Train unsupervised anomaly detector for early drift flagging
+
+[ ] Implement Weibull/Cox survival models and LightGBM RUL baseline
+
+[ ] Add SHAP feature attribution to identify top failure drivers
+
+[ ] Package real-time scoring API for simulated IoT telemetry streams
